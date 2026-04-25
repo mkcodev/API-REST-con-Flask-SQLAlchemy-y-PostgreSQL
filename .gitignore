@@ -1,0 +1,15 @@
+# Variables de entorno — NUNCA subir al repo (contiene contraseñas)
+.env
+
+# Caché de Python — archivos compilados generados automáticamente
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Migraciones compiladas
+migrations/__pycache__/
+migrations/versions/__pycache__/
